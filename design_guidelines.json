@@ -1,0 +1,139 @@
+{
+  "project_name": "Farzeen Soha Portfolio",
+  "domain": "Personal Portfolio / Software Developer",
+  "theme": "Dark",
+  "archetype": "Archetype 5 (Jewel & Luxury) with Tech Undertones",
+  "vibe": "Modern, 'Five-Star' elegance, immersive, sophisticated, and responsive.",
+  "color_palette": {
+    "background": {
+      "base": "#0A0A0C",
+      "surface": "#121216",
+      "glass": "rgba(255, 255, 255, 0.03)"
+    },
+    "text": {
+      "primary": "#F4F4F5",
+      "secondary": "#A1A1AA",
+      "accent": "#9EB2A2"
+    },
+    "accents": {
+      "sage_green": "#7A907C",
+      "misty_blue": "#5F7A8C",
+      "obsidian_charcoal": "#1C1C21",
+      "champagne_gold_subtle": "#D4C5B0"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.08)",
+      "active": "rgba(122, 144, 124, 0.4)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "headings": "Cormorant Garamond, serif",
+      "body": "Outfit, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "rules": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-light tracking-tight",
+      "h3": "text-xl sm:text-2xl font-normal",
+      "body": "text-base font-light leading-relaxed text-secondary",
+      "labels": "text-xs tracking-[0.2em] uppercase text-accent"
+    }
+  },
+  "surface_strategies": {
+    "hero_overlay": "bg-black/40 with a bottom-to-top gradient fade to seamless dark background",
+    "glassmorphism": "backdrop-blur-xl bg-white/5 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)] rounded-2xl",
+    "buttons": "bg-sage_green text-white hover:bg-white hover:text-black transition-colors duration-300 rounded-none px-8 py-3 tracking-wide",
+    "cards": "bg-surface border border-subtle hover:border-active transition-all duration-300 rounded-xl overflow-hidden"
+  },
+  "interactions_and_motion": {
+    "global": "Use Framer Motion for smooth scroll reveals (fade up and slightly scale).",
+    "hover_effects": "Image zoom on hover for Certifications and 'Me Not in the Audience' gallery. Subtle Y-axis translation (-translate-y-2) for Project cards.",
+    "carousel": "Smooth crossfade background carousel in the Hero section.",
+    "scroll": "Horizontal scroll functionality for Core Sections (Workshops, Conferences). Lenis smooth scrolling recommended."
+  },
+  "iconography": {
+    "library": "lucide-react",
+    "style": "Thin stroke, minimalist, aligning with the elegant theme."
+  },
+  "layout_and_spacing": {
+    "general": "Generous spacing. Use p-8, p-12, or p-20 to provide breathing room and elevate the luxury feel.",
+    "grid_bento": "Asymmetric bento box layouts for projects. grid-cols-1 md:grid-cols-12 with varied spans (e.g., col-span-8, col-span-4).",
+    "mobile_first": "Ensure all horizontal scrolls degrade gracefully to vertical stacks or touch-friendly sliders on mobile."
+  },
+  "media": {
+    "hero_carousel": [
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/3d15a842-77ee-435d-a2cb-c91ac8172f46/images/c7920063ad12008eb7e1434439617629f9f8a74820b5bac57e183fee51be26b4.png",
+        "description": "Cinematic dark developer portfolio background with deep charcoal and misty blue."
+      },
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/3d15a842-77ee-435d-a2cb-c91ac8172f46/images/c0cc368a93881ff94cd696e0d1f06611bea04f487461d67283b67c82b16e54bb.png",
+        "description": "Matte obsidian textures with subtle misty blue edge lighting."
+      }
+    ],
+    "me_not_in_audience": [
+      {
+        "url": "https://images.unsplash.com/photo-1642521684111-d5464d8fef88?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHNwZWFraW5nJTIwYXQlMjB0ZWNoJTIwY29uZmVyZW5jZSUyMHBhbmVsJTIwYXVkaWVuY2V8ZW58MHx8fHwxNzc4Njg0NjYyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Woman standing on a stage at a tech conference."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1700651691401-b6775c93f5a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHNwZWFraW5nJTIwYXQlMjB0ZWNoJTIwY29uZmVyZW5jZSUyMHBhbmVsJTIwYXVkaWVuY2V8ZW58MHx8fHwxNzc4Njg0NjYyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Woman speaking in front of a microphone."
+      }
+    ],
+    "contact_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/3d15a842-77ee-435d-a2cb-c91ac8172f46/images/bd074718861fe2446f4ada590415e859c5f0eea8c22ec337d8c9893971648612.png",
+      "description": "Elegant dark topographical map lines in metallic sage green."
+    }
+  },
+  "sections": [
+    {
+      "name": "Navigation & Header",
+      "design_rules": "Sticky 'Crystal Glass' header (backdrop-blur-xl bg-black/60) to remain readable over the image carousel. Must include Logo ('Farzeen Soha'), 4 links, and a primary CTA ('Contact')."
+    },
+    {
+      "name": "Hero Section ('About Me')",
+      "design_rules": "Dynamic faded background carousel. 100vh height. Text alignment: Left-aligned with generous padding. Use the H1 typography rules. Incorporate a short, impactful bio highlighting 'designing, building and interacting'. Ensure heavy z-index management so text sits clearly over the background overlay."
+    },
+    {
+      "name": "Experience & Education Timeline",
+      "design_rules": "Clean vertical scroll timeline. Use subtle borders (border-l border-white/10). Nodes should pulse with sage green on hover or scroll reveal. Text uses high contrast white/light gray."
+    },
+    {
+      "name": "Me Not in the Audience",
+      "design_rules": "High-impact horizontal scroll gallery. Use Framer Motion for scroll progress. Full-bleed or large images showing workshops/leadership. Hover to slightly scale up image inside its container. Overlaid text with glassmorphism backing."
+    },
+    {
+      "name": "Certifications & Courses",
+      "design_rules": "Grid layout (grid-cols-1 sm:grid-cols-2 lg:grid-cols-3). Hover-to-zoom certificate previews. Elegant styling with minimal text, letting the certificate imagery take center stage."
+    },
+    {
+      "name": "Projects",
+      "design_rules": "Feature-rich bento cards. Deep Charcoal backgrounds, 1px white/10 borders. Include tech stack badges (pill shape, sage green text on charcoal bg). GitHub link icons integrated elegantly into the card top-right. Hover: subtle lift (-translate-y-1) and active border color."
+    },
+    {
+      "name": "Skills",
+      "design_rules": "Minimalist 'pill' layout. A staggered wrap container. Pills have dark backgrounds, subtle misty blue or white/10 borders, and white text. Hover fills the pill with sage green."
+    },
+    {
+      "name": "Admin Dashboard (Hidden)",
+      "design_rules": "Use Shadcn UI. Function-first, strict grid hierarchy. Clean table layouts to view, edit, and add content (Experience, Projects, etc.). Dark mode compatible but strictly utilitarian to ensure speed and clarity. No decorative animations."
+    },
+    {
+      "name": "Contact Section",
+      "design_rules": "Form section with 'Contact Background' media. Shadcn UI for inputs and textareas but heavily customized to fit the Five-Star theme (dark inputs, no glaring white backgrounds). Include fields for Subject, Body, and Attachments. Primary CTA submits to sohafarzeen@gmail.com."
+    }
+  ],
+  "testing_requirements": {
+    "data_testid": "All interactive and key informational elements MUST include a data-testid attribute (e.g., data-testid='contact-submit-button', data-testid='admin-login-input')."
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the Jewel & Luxury archetype. Avoid generic blue/purple SaaS colors.",
+    "Do NOT use 'Inter' for headings. Use Cormorant Garamond for elegance.",
+    "Implement the background carousel in the Hero section using Framer Motion (crossfade).",
+    "Ensure horizontal scroll for 'Me Not in the Audience' is touch-friendly and utilizes Framer Motion/GSAP.",
+    "Integrate Shadcn UI strictly for forms, dropdowns, and the Admin Dashboard to save time, but customize standard HTML/Tailwind for the high-end marketing sections.",
+    "Never use placeholder URLs. Use the provided media URLs."
+  ]
+}

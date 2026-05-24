@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Outfit:wght@200;300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+
+:root {
+    --bg-base: #0A0A0C;
+    --bg-surface: #121216;
+    --bg-glass: rgba(255, 255, 255, 0.03);
+    --text-primary: #F4F4F5;
+    --text-secondary: #A1A1AA;
+    --text-accent: #9EB2A2;
+    --sage: #7A907C;
+    --misty: #5F7A8C;
+    --gold: #D4C5B0;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-active: rgba(122, 144, 124, 0.4);
+}
+
+html, body, #root {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: 'Outfit', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+::selection {
+    background: var(--sage);
+    color: #0A0A0C;
+}
+
+.font-serif-display {
+    font-family: 'Cormorant Garamond', serif;
+}
+.font-mono-tech {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: rgba(122,144,124,0.25); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(122,144,124,0.5); }
+
+/* Horizontal scroll: hide scrollbar on gallery */
+.h-scroll::-webkit-scrollbar { display: none; }
+.h-scroll { scrollbar-width: none; }
+
+/* Glass card */
+.glass {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Letter-spaced labels */
+.label-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--sage);
+}
+
+/* Shadcn variables — keep dark */
+@layer base {
+    :root {
+        --background: 240 6% 4%;
+        --foreground: 0 0% 96%;
+        --card: 240 6% 7%;
+        --card-foreground: 0 0% 96%;
+        --popover: 240 6% 7%;
+        --popover-foreground: 0 0% 96%;
+        --primary: 130 9% 52%;
+        --primary-foreground: 0 0% 8%;
+        --secondary: 240 4% 12%;
+        --secondary-foreground: 0 0% 96%;
+        --muted: 240 4% 12%;
+        --muted-foreground: 0 0% 65%;
+        --accent: 200 18% 46%;
+        --accent-foreground: 0 0% 96%;
+        --destructive: 0 70% 45%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 240 5% 18%;
+        --input: 240 5% 18%;
+        --ring: 130 9% 52%;
+        --radius: 0.75rem;
+    }
+}
+
+@layer base {
+    * { @apply border-border; }
+    body { @apply bg-background text-foreground; }
+}
+
+/* Hide arrows on number inputs */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* Animated underline */
+.link-underline {
+    position: relative;
+}
+.link-underline::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: -4px;
+    height: 1px; width: 0;
+    background: var(--sage);
+    transition: width 300ms ease;
+}
+.link-underline:hover::after { width: 100%; }
