@@ -1,3 +1,4 @@
+import { useCallback } from "react";
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
@@ -242,8 +243,13 @@ function SectionEditor({ section }) {
   const [editing, setEditing] = useState(null);
   const [adding, setAdding] = useState(false);
 
-  const load = () => api.list(section).then(setItems);
-  useEffect(() => { load(); }, [section]);
+  const load = useCallback(() => {
+    api.list(section).then(setItems);
+  }, [section]);
+
+  useEffect(() => {
+    load();
+  }, [load]);
 
   const remove = async (id) => {
     if (!window.confirm("Delete this item?")) return;
